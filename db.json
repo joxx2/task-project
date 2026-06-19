@@ -1,0 +1,53 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "admin",
+      "email": "admin@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": "2",
+      "name": "john",
+      "email": "john@gmail.com",
+      "password": "john123"
+    },
+    {
+      "name": "jon",
+      "email": "jonhajredinaj11@gmail.com",
+      "password": "123456",
+      "id": "LPwU8WHF_bU"
+    },
+    {
+      "name": "joni",
+      "email": "jonhajredinaj1@gmail.com",
+      "password": "111111",
+      "id": "mo88HCC3fQU"
+    },
+    {
+      "name": "jonii",
+      "email": "jonhajredinaj111@gmail.com",
+      "password": "111111",
+      "id": "FNWqyAxVX2Y"
+    },
+    {
+      "name": "jon hajredinaj",
+      "email": "jonhajredinaj19@gmail.com",
+      "password": "111111",
+      "id": "QUKHV3ThZOA"
+    },
+    {
+      "name": "jon1",
+      "email": "jonhajredinaj@gmail.com",
+      "password": "123456",
+      "id": "x2wgD28P_ko"
+    },
+    {
+      "name": "joni1",
+      "email": "jonhajredinaj0@gmail.com",
+      "password": "111111",
+      "id": "KkmGAZnOP4Y"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
